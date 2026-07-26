@@ -178,5 +178,5 @@ This project is licensed under the [MIT License](LICENSE).
 
 ## 👤 Author
 
-Built by [Your Name] — feel free to reach out or connect on [LinkedIn/GitHub].
+Built by Appalaraju Muradanda — feel free to reach out or connect on https://www.linkedin.com/in/appalaraju-muradanda-1bb437369/.
 >>>>>>> b614736eb4ce0a7303f0fb89d22709e98579ee1a
